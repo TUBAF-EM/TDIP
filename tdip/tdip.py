@@ -885,7 +885,7 @@ class TDIP:
         f = pg.frameworks.LinearModelling(K)
         f.setMesh(self.ERT.mesh, ignoreRegionManager=True)
         C1 = self.ERT.fop.constraints()
-        C = pg.matrix.FrameConstraintMatrix(C1, len(self.tau))
+        C = pg.matrix.FrameConstraintMatrix(C1, len(self.tau), scale=kwargs.pop("scale", 1.0))
         self.dinv = pg.Inversion(fop=f)
         self.dinv.modelTrans = pg.trans.TransLog()
         # inv.dataTrans = pg.trans.TransLog()
