@@ -1,0 +1,40 @@
+cff-version: 0.6
+title: Time-Domain Induced-Polarization data processing
+message: There is no software paper but you can cite the paper of its first use.
+type: software
+authors:
+  - given-names: Thomas
+    family-names: Günther
+    email: thomas@pygimli.org
+    orcid: 'https://orcid.org/0000-0001-5409-0273'
+repository-code: 'https://github.com/TUBAF-EM/FDIP'
+url: 'https://tubaf-em.github.io/FDIP'
+license: Apache-2.0
+
+preferred-citation:
+  type: article
+  journal: Journal of Applied Geophysics
+  year: 2020
+  title: >-
+    Spectral two-dimensional inversion of frequency-domain induced
+    polarization data from a mining slag heap
+  authors:
+    - given-names: Tina
+      family-names: Martin
+      email: tina.martin@tg.lth.se
+      orcid: 0000-0002-1059-4514
+    - given-names: Thomas
+      family-names: Günther
+      email: thomas@pygimli.org
+      orcid: 0000-0001-5409-0273
+    - given-names: Torleif
+      family-names: Dahlin
+      email: torleif.dahlin@tg.lth.se
+      orcid: 0009-0004-2377-4743
+    - given-names: Adrian
+      family-names: Flores Orozco
+      email: adrian.flores-orozco@geo.tuwien.ac.at
+  doi: 10.1016/j.jappgeo.2020.104141
+  volume: 180
+  start: 104141
+  license: CC-BY-4.0

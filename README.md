@@ -6,12 +6,12 @@ Whereas the ERT module only includes only single-frequency or chargeability inve
 For details and examples, we refer to Martin et al. (2020) where it was first used, and the accompanying Zenodo data sets with codes.
 Further application was already published by Rossi et al. (2018) or Bazin et al. (2018).
 
-The package can be installed by `pip install FDIP`.
-It is hosted at <https://github.com/TUBAF-EM/FDIP>.
+The package can be installed by `pip install TDIP`.
+It is hosted at <https://github.com/TUBAF-EM/TDIP>.
 To use the package and stay updated, just
 
-1. `git clone https://github.com/TUBAF-EM/FDIP.git`
-2. to its location with bash, PowerShell etc.
+1. `git clone https://github.com/TUBAF-EM/TDIP.git`
+2. go to its location with bash, PowerShell etc.
 3. install the code editable by `pip install -e .`
 4. Update at any later time by `git pull`
 

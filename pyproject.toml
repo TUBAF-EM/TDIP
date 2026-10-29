@@ -12,7 +12,7 @@ include = ["tdip*"]
 
 [project]
 name = "TDIP"
-version = "0.5.0"
+version = "0.6.0"
 # dynamic = ["version"]
 
 requires-python = ">=3.10"
