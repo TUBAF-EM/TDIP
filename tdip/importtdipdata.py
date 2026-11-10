@@ -262,7 +262,7 @@ def importAres2(filename, verbose=True, return_header=False, return_all=False):
             return data
 
 
-def importQUI(filename, verbose=True, return_header=False, return_all=True):
+def importQUI(filename, verbose=True, return_header=False, return_all=False):
     """Import ERT/IP data from QUI (EEM software) format."""
     import pandas as pd
     header = {}
